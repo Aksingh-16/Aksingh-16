@@ -2,6 +2,7 @@
 <h3 align="center">AI Automation Engineer · Workflow Automation · E-commerce Operations</h3>
 
 <p align="center">
+  <a href="https://nanscape.vercel.app/"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://www.upwork.com/freelancers/~013e62d2913f547c9f"><img src="https://img.shields.io/badge/Hire%20me%20on%20Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/></a>
   <a href="https://www.linkedin.com/in/akash-singh222/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Aksingh-16"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -71,5 +72,6 @@ I have hands-on experience in e-commerce operations (Shopify, WooCommerce) and c
 
 Have a repetitive process that's eating your team's time? I'd love to help automate it.
 
+- 🌐 **Website:** [nanscape.vercel.app](https://nanscape.vercel.app/)
 - 💼 **Hire me:** [Upwork](https://www.upwork.com/freelancers/~013e62d2913f547c9f)
 - 🔗 **Connect:** [LinkedIn](https://www.linkedin.com/in/akash-singh222/)
